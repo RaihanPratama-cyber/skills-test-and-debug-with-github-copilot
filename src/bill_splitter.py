@@ -26,6 +26,13 @@ def split_bill(
 
     tip = subtotal_amount * tip_rate / ONE_HUNDRED
     total = (subtotal_amount + tip).quantize(CENT, rounding=ROUND_HALF_UP)
-    share = (total / people).quantize(CENT, rounding=ROUND_HALF_UP)
 
-    return [share] * people
+    total_cents = int(total / CENT)
+    base_cents, remainder = divmod(total_cents, people)
+
+    shares = []
+    for index in range(people):
+        cents = base_cents + (1 if index < remainder else 0)
+        shares.append((Decimal(cents) * CENT).quantize(CENT))
+
+    return shares
