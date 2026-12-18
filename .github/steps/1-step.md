@@ -11,7 +11,7 @@ Copilot is useful for explaining unfamiliar code and suggesting hypotheses. Its 
 
 ### ⌨️ Activity: Explain the code and form a hypothesis
 
-![Codespaces workspace with bill_splitter.py open, the baseline tests passing in the terminal, and an evidence-focused prompt in Copilot Chat](../images/activity-investigate-workspace.png)
+![Codespaces workspace with bill_splitter.py open, the baseline tests passing in the terminal, and an evidence-focused prompt in Copilot Chat](https://github.com/RaihanPratama-cyber/skills-test-and-debug-with-github-copilot/blob/main/.github/images/activity-investigate-workspace.png?raw=true)
 
 1. In the **GitHub web UI**, open the exercise issue that contains this comment.
 

@@ -8,7 +8,7 @@ Generated tests frequently overrepresent common inputs. Add cases around roundin
 
 ### ⌨️ Activity: Add edge cases that expose the bug
 
-![Codespaces editor and terminal showing the two remainder-cent tests, their expected failures, and the follow-up diagnosis prompt](../images/activity-edge-case-failures.png)
+![Codespaces editor and terminal showing the two remainder-cent tests, their expected failures, and the follow-up diagnosis prompt](https://github.com/RaihanPratama-cyber/skills-test-and-debug-with-github-copilot/blob/main/.github/images/activity-edge-case-failures.png?raw=true)
 
 1. In **Copilot Chat**, ask for likely edge cases in money splitting. Compare the suggestions with your hypothesis in `DEBUGGING.md`; do not accept the list blindly.
 
